@@ -1,0 +1,47 @@
+# Project data / large stuff (don't commit datasets or generated outputs)
+data/
+dataset/
+datasets/
+pcb-defect-dataset/
+roi_dataset/
+generated_data/
+dcgan_outputs/
+results/
+logs/
+runs/
+checkpoints/
+
+# Model weights / training artifacts
+*.pth
+*.pt
+*.ckpt
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+venv/
+env/
+.venv/
+virtualenvs/
+
+# Jupyter
+.ipynb_checkpoints/
+# if you DO want to keep notebooks, remove the previous line
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Misc
+*.zip
+*.tar.gz
+*.egg-info/
+dist/
+build/
+
